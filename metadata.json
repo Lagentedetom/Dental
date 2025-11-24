@@ -1,0 +1,7 @@
+{
+  "name": "LumiSmile AI - Análisis Dental",
+  "description": "Aplicación de análisis de tono dental impulsada por IA para recomendaciones de blanqueamiento personalizadas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
